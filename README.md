@@ -91,6 +91,10 @@ tyr --prelude base.R --prelude stats.R --prelude r-typeshed/packages/rlang/rlang
 | cli | 3.6.6 | the functions vctrs and tidyr use | – |
 | vctrs | 0.7.3 | none yet (EXPORTS only, for tidyr's `import(vctrs)`) | – |
 | zoo | 1.9-1 | none yet (EXPORTS only, for sandwich's `import(zoo)`) | – |
+| tibble | 3.3.1 | the functions texvars uses | – |
+| dplyr | 1.2.1 | the functions texvars uses | – |
+| DT | 0.34.0 | the functions texvars uses | – |
+| tools | 4.6.2 (R) | the functions texvars uses | – |
 
 ## License
 
