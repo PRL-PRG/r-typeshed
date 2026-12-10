@@ -4,11 +4,11 @@
 
 # The rows of the data frames of `...` (and of the lists of data frames),
 # one after the other: of the type of the first one, a tibble or a data frame.
-#| dplyr::bind_rows : (...: any, .id:chr1|null?) -> { any }<tbl_df, tbl, data.frame> with { names: CHR, any } | { any }<data.frame> with { names: CHR, any }
+#| dplyr::bind_rows : (...: any, .id:chr1|null?) -> { any }<tbl_df, tbl, data.frame> with { any } | { any }<data.frame> with { any }
 # The rows of `x` that have a match in `y` (`semi_join`), or none
 # (`anti_join`). They are generic: of a tibble, a tibble; of another class, a
 # result of which the type says nothing.
-#| dplyr::semi_join : (x:{ any }<tbl_df, tbl, data.frame> with { names: CHR, any }, y:any, by:any?, copy:lgl1?, ...: any) -> { any }<tbl_df, tbl, data.frame> with { names: CHR, any }
+#| dplyr::semi_join : (x:{ any }<tbl_df, tbl, data.frame> with { any }, y:any, by:any?, copy:lgl1?, ...: any) -> { any }<tbl_df, tbl, data.frame> with { any }
 #|                 && (x:any, y:any, by:any?, copy:lgl1?, ...: any) -> dyn
-#| dplyr::anti_join : (x:{ any }<tbl_df, tbl, data.frame> with { names: CHR, any }, y:any, by:any?, copy:lgl1?, ...: any) -> { any }<tbl_df, tbl, data.frame> with { names: CHR, any }
+#| dplyr::anti_join : (x:{ any }<tbl_df, tbl, data.frame> with { any }, y:any, by:any?, copy:lgl1?, ...: any) -> { any }<tbl_df, tbl, data.frame> with { any }
 #|                 && (x:any, y:any, by:any?, copy:lgl1?, ...: any) -> dyn
